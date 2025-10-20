@@ -1,0 +1,67 @@
+/* Login.css */
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: var(--spacing-2xl);
+  background-color: var(--gray-bg);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--orange);
+  font-size: var(--font-3xl);
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.login-container input {
+  padding: var(--spacing-md);
+  border-radius: var(--rounded-md);
+  border: none;
+  outline: none;
+  font-size: var(--font-md);
+  background-color: var(--dark-gray);
+  color: var(--white);
+}
+
+.login-container button {
+  padding: var(--spacing-md);
+  border: none;
+  border-radius: var(--rounded-md);
+  background-color: var(--green);
+  color: var(--white);
+  font-size: var(--font-md);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #1e974b; /* لون أخضر أغمق على hover */
+}
+
+.login-container p {
+  margin-top: var(--spacing-md);
+  font-size: var(--font-sm);
+  color: var(--white);
+}
+
+.login-container a {
+  color: var(--blue);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+.changeTo {
+  direction: rtl;
+}

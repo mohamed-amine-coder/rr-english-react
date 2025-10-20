@@ -1,0 +1,115 @@
+.vocabulary-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--gray-bg, #2e2e2e);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: 'Tajawal', sans-serif;
+  color: var(--white, #fff);
+}
+
+.vocabulary-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--blue, #0077ff);
+}
+
+.progress-container {
+  background-color: #555;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  height: 20px;
+}
+
+.progress-bar {
+  background-color: var(--green, #29b864);
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.question-group {
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+.word-card {
+  background-color: #444;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  font-size: 1.4rem;
+}
+
+.sound {
+  display: block;
+  font-style: italic;
+  margin-bottom: 0.3rem;
+}
+
+.options-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.option-btn {
+  background-color: var(--orange, #ff7b00);
+  color: var(--white, #fff);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  min-width: 100px;
+  transition: background-color 0.3s ease;
+}
+
+.option-btn:hover {
+  background-color: var(--green, #29b864);
+}
+
+.option-btn.correct {
+  background-color: var(--green, #29b864);
+}
+
+.option-btn.wrong {
+  background-color: var(--muted-red, #d16c6c);
+}
+
+.feedback-text {
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+.next-btn {
+  background-color: var(--blue, #0077ff);
+  color: var(--white, #fff);
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: var(--green, #29b864);
+}
+
+.next-group-btn {
+  background-color: var(--green, #29b864);
+  color: var(--white, #fff);
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.next-group-btn:hover {
+  background-color: var(--blue, #0077ff);
+}

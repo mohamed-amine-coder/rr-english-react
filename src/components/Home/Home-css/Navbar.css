@@ -1,0 +1,165 @@
+/* Navbar.css - استخدام متغيرات root من الملف العام */
+.rr-nav {
+  background: linear-gradient(90deg, rgba(0,119,255,0.12), rgba(41,184,100,0.06));
+  color: var(--white);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+/* محتوى محاط بمحدد العرض */
+.rr-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: calc(var(--spacing-sm)) var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  justify-content: space-between;
+}
+
+/* شعار العلامة */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding-left: var(--spacing-lg);
+}
+.brand-logo img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+.brand-logo {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--rounded-md);
+  background: linear-gradient(135deg, var(--blue), var(--green));
+  box-shadow: var(--shadow-md);
+}
+.brand-text h1 {
+  margin: 0;
+  font-size: var(--font-lg);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--orange);
+  letter-spacing: 0.4px;
+}
+.brand-sub {
+  margin: 0;
+  font-size: var(--font-xs);
+  color: var(--white);
+}
+
+/* روابط التنقل الرئيسية */
+.nav-links {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+.nav-link {
+  color: var(--orange);
+  text-decoration: none;
+  font-size: var(--font-md);
+  font-weight: 700;
+  padding: calc(var(--spacing-sm)) calc(var(--spacing-md));
+  border-radius: var(--rounded-sm);
+  transition: background-color 0.18s ease, transform 0.12s ease;
+}
+/* أزرار الإجراءات */
+.nav-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: center;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--rounded-md);
+  font-size: var(--font-sm);
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+.btn-ghost {
+  background: transparent;
+  color: rgba(255,255,255,0.95);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.btn-primary {
+  background: linear-gradient(90deg, var(--orange), #ff9a42);
+  color: var(--black);
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(255,123,0,0.12);
+}
+
+/* زر التoggle للقائمة في الشاشات الصغيرة */
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  gap: 4px;
+  flex-direction: column;
+  cursor: pointer;
+}
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+}
+
+/* Hover effect عام */
+.rr-nav:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* استجابة للعرض */
+@media (max-width: 880px) {
+  .nav-links {
+    display: none;
+  }
+  .nav-actions {
+    display: none;
+  }
+  .nav-toggle {
+    display: flex;
+  }
+}
+
+/* تصميم للقائمة السفلية المنسدلة عند تفعيل الـ toggle
+   هذه القواعد جاهزة لإضافة منطق الجافاسكريبت لاحقاً */
+.rr-nav.open .nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: linear-gradient(180deg, rgba(34,34,34,0.98), rgba(46,46,46,0.98));
+  padding: var(--spacing-lg);
+  border-bottom-left-radius: var(--rounded-xl);
+  border-bottom-right-radius: var(--rounded-xl);
+}
+
+/* لمسات نهائية */
+.nav-link:focus,
+.btn:focus {
+  outline: 3px solid rgba(255,255,255,0.06);
+  outline-offset: 2px;
+}

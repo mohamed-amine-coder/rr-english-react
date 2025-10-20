@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap');
+
+.method-section{
+  max-width: var(--max-width);
+  margin: var(--spacing-2xl) auto;
+  padding: var(--spacing-lg);
+  box-sizing: border-box;
+  direction: rtl;
+  font-family: var(--font-family);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+/* عنوان القسم */
+.method-title{
+  font-size: clamp(1.25rem, 3.6vw, var(--font-4xl));
+  margin: 0;
+  font-weight: 800;
+  text-align: center;
+  color: var(--white);
+}
+
+/* لائحة العناصر */
+.method-list{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2xl);
+  align-items: center;
+}
+
+/* عنصر واحد: صف يحتوي على صورة ونص */
+.method-item{
+  width: 100%;
+  max-width: 980px;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: var(--spacing-lg);
+  align-items: center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.05));
+  border: 1px solid rgba(255,255,255,0.03);
+  padding: var(--spacing-md);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-md);
+}
+
+/* قلب الترتيب لكل تاني عنصر */
+.method-item.reverse{
+  grid-template-columns: 1fr 380px;
+  text-align: left;
+}
+
+/* وسائط الميديا */
+.method-media{
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.method-media img{
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--rounded-md);
+  object-fit: cover;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.45));
+}
+
+/* المحتوى النصي */
+.method-body{
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.method-item-title{
+  margin: 0;
+  font-size: var(--font-2xl);
+  font-weight: 800;
+  color: var(--white);
+  text-align: right;
+}
+
+.method-item-text{
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #e6e6e6;
+  text-align: right;
+}
+
+/* عندما يكون العنصر معكوس نبدلو المحاذاة ديال النص */
+.method-item.reverse .method-item-title,
+.method-item.reverse .method-item-text{
+  text-align: left;
+}
+
+/* استجابة: تكديس عمودي على الشاشات الصغيرة */
+@media (max-width: 900px){
+  .method-item{
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: var(--spacing-sm);
+  }
+
+  .method-item.reverse{
+    grid-template-columns: 1fr;
+  }
+
+  .method-media img{
+    width: 92%;
+    max-width: 420px;
+  }
+
+  .method-item-title,
+  .method-item-text{
+    text-align: center;
+  }
+}
+
+/* تحسين الوصول للوحة المفاتيح */
+.method-item:focus-within{
+  box-shadow: 0 0 0 4px rgba(0,119,255,0.12), var(--shadow-lg);
+  outline: none;
+}

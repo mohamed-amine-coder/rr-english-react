@@ -1,0 +1,98 @@
+/* Signup.css */
+.signup-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: var(--spacing-2xl);
+  background-color: var(--gray-bg);
+  border-radius: var(--rounded-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.signup-container h2 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--orange);
+  font-size: var(--font-3xl);
+}
+
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.signup-container input {
+  padding: var(--spacing-md);
+  border-radius: var(--rounded-md);
+  border: none;
+  outline: none;
+  font-size: var(--font-md);
+  background-color: var(--dark-gray);
+  color: var(--white);
+}
+
+.signup-container input:focus {
+  border: 1px solid var(--blue);
+}
+.signup-container button {
+  padding: var(--spacing-md);
+  border: none;
+  border-radius: var(--rounded-md);
+  background-color: var(--green);
+  color: var(--white);
+  font-size: var(--font-md);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-container button:hover {
+  background-color: #1e974b;
+}
+
+.signup-container p {
+  margin-top: var(--spacing-md);
+  font-size: var(--font-sm);
+  color: var(--white);
+}
+
+.signup-container a {
+  color: var(--blue);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signup-container a:hover {
+  text-decoration: underline;
+}
+
+.gender-selection {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  margin: var(--spacing-md) 0;
+}
+
+.gender-btn {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border: 1px solid #555;
+  border-radius: var(--rounded-md);
+  cursor: pointer;
+  user-select: none;
+  background: var(--dark-gray);
+  color: var(--white);
+  transition: all 0.3s;
+}
+
+.gender-btn:hover {
+  border-color: var(--blue);
+}
+
+.gender-btn.selected {
+  background: var(--blue);
+  color: var(--white);
+  border-color: var(--blue);
+}
+
+.changeTo {
+  direction: rtl;
+}
